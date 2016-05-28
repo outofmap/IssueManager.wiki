@@ -8,19 +8,19 @@ show user’s proejct list
 select a project
 show issue list with the project 
 ===============
-project
+project   
 make
 show
 update
 delete
 
-issue
+issue   
 make
 show
 update
 delete
 
-reply
+reply   
 make
 show
 update
