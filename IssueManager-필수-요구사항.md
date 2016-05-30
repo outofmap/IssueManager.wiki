@@ -2,12 +2,13 @@
 * 모든 **핵심기능** 이 정상적으로 동작해야 한다.
 * Clean Code (읽기 좋음, 중복이 없고, 객체지향적인 코드)
 * 로직이 있는 곳은 가능한 단위 테스트 코드가 있어야 함. v
+
 ### 핵심기능
-• 이슈 관리가 가능해야 한다. (crud)
-• 마일스톤 관리가 가능해야 한다. (due date / title)
-• 이슈에 작업자를 배정할 수 있어야 한다. (assignee - project's userList)  
-• 이슈에 라벨을 추가/삭제할 수 있어야 한다. (label - select box ??)
-• 파일 첨부가 가능해야 한다. (issue1개 - 파일 1개만)
+* 이슈 관리가 가능해야 한다. (crud)    
+* 마일스톤 관리가 가능해야 한다. (due date / title)      
+* 이슈에 작업자를 배정할 수 있어야 한다. (assignee - project's userList)     
+* 이슈에 라벨을 추가/삭제할 수 있어야 한다. (label - select box ??)    
+* 파일 첨부가 가능해야 한다. (issue1개 - 파일 1개만)
 
 ### 적용
 * Transaction 처리를 고려하기 
