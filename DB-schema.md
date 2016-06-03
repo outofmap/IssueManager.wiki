@@ -1,1 +1,1 @@
-![2016-05-28 5 32 58](https://cloud.githubusercontent.com/assets/11879870/15626221/3d8569fe-24fa-11e6-945b-f161ca376948.png)
+<img width="944" alt="2016-06-03 9 33 06" src="https://cloud.githubusercontent.com/assets/11879870/15765310/43357d58-296e-11e6-821c-4bcfb741fcef.png">
